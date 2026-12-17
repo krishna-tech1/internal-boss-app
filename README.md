@@ -1,17 +1,27 @@
-# internal_boss_app
+# Internal Boss App (Flutter)
 
-A new Flutter project.
+Cross-platform **Flutter** client (`internal_boss_app`) built with **Riverpod** state management for internal operations, auth flows, and team workflows.
+
+## Tech Stack
+
+- Flutter & Dart
+- Flutter Riverpod (`flutter_riverpod`)
+- Material Design UI (Android, iOS, Web, macOS)
+
+## Project Structure
+
+- `lib/main.dart` — App entry point wrapped in `ProviderScope`
+- `lib/core/` — Theme and shared utilities
+- `lib/features/` — Feature modules (`splash`, `auth`, `home`, etc.)
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/krishna-tech1/internal-boss-app.git
+cd internal-boss-app && flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## License
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Licensed under the [MIT License](./LICENSE).
